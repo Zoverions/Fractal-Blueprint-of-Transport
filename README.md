@@ -1,3 +1,5 @@
+> **Proposed historical archive:** This is a speculative multi-scale transport blueprint, not validated engineering or science. See [ARCHIVE_NOTICE.md](ARCHIVE_NOTICE.md) and [MIGRATION_ROADMAP.md](MIGRATION_ROADMAP.md).
+
 # Project Zoverions: The Fractal Blueprint of Transport
 
 **Version:** 15.4.6 (Definitive Integrated)
